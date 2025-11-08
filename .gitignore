@@ -1,0 +1,15 @@
+# Abaikan semua file HTML yang di-generate oleh JavaDocs
+*.html
+
+# Abaikan file CSS dan JS yang di-generate
+*.css
+*.js
+
+# Abaikan folder dan file lain yang di-generate JavaDocs
+element-list
+help-doc.html
+package-list
+serialized-form.html
+
+# Jika Anda compile Java, abaikan file .class
+*.class
